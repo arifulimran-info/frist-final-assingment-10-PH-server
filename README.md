@@ -2,8 +2,15 @@
 
 REST API for CaterPro, built with Express and MongoDB. It verifies BetterAuth JWTs, enforces role-based access (Admin, Catering Manager, Customer), calculates booking totals on the server, verifies Stripe payments on the backend, and powers the AI catering assistant.
 
-**Live API URL:** https://your-caterpro-server.vercel.app  
-**Client repository:** https://github.com/your-username/caterpro-client
+Live Client Link: https://clientfinalassingment10.vercel.app
+Live Server Link: https://serverfristfinalassingment10.vercel.app
+Repo Client Link: https://github.com/arifulimran-info/final_assingment-10_PH_Client
+Repo Server Link: https://github.com/arifulimran-info/frist-final-assingment-10-PH-server
+
+Admin Email: admin@email.com
+Admin Password: Aa123456789
+Manager Email: manager@email.com
+Manager Password: Aa123456789
 
 ## Key features
 - JWT verification against the client's BetterAuth JWKS endpoint (`/api/auth/jwks`), plus fresh role and active-status lookup from MongoDB on every request
